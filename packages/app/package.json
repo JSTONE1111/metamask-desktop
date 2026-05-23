@@ -224,11 +224,11 @@
     "swappable-obj-proxy": "^1.1.0",
     "textarea-caret": "^3.0.1",
     "unicode-confusables": "^0.1.1",
-    "uuid": "^8.3.2",
+    "uuid": "^14.0.0",
     "valid-url": "^1.0.9",
     "web3-stream-provider": "^4.0.0",
     "webextension-polyfill": "^0.8.0",
-    "ws": "^7.4.6",
+    "ws": "^8.21.0",
     "zxcvbn": "^4.4.2"
   },
   "devDependencies": {
@@ -328,7 +328,7 @@
     "dotenv": "^16.0.3",
     "dotenv-cli": "^6.0.0",
     "duplexify": "^4.1.1",
-    "electron": "^23.2.2",
+    "electron": "^42.2.0",
     "electron-builder": "^23.3.3",
     "electron-notarize": "^1.2.1",
     "enzyme": "^3.10.0",
